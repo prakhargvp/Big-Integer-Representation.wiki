@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/1624803/does-resizing-a-vector-invalidate-iterators
