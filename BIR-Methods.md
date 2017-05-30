@@ -1,9 +1,10 @@
 BIR()	
 
-	> Defaul Constructor of BIR Class
+	> Defaul Constructor of BIR Class, To set the initial Value.
+
 BIR(string str)	
 
-	> 
+	> Constructor with Argument, To input in a single line.
 
 BIR(string a, string b, string operation)	
 
