@@ -1,40 +1,40 @@
-	BIR()
+BIR()
 
-	BIR(string str)
+BIR(string str)
 
-	BIR(string a, string b, string operation)
+BIR(string a, string b, string operation)
 
-	int input()
+int input()
 
-	int read(string)
+int read(string)
 
-	int read(string,string,string)
+int read(string,string,string)
 
-	string getNum1()
+string getNum1()
 
-	string getNum2()
+string getNum2()
 
-	string result()
+string result()
 
-	string removeZero(string)
+string removeZero(string)
 
-	void split(string)
+void split(string)
 
-	void initOperation()	
+void initOperation()
 
-	bool validation()
+bool validation()
 
-	void resolveSign()
+void resolveSign()
 
-	string resolveSign(string)
+string resolveSign(string)
 
-	void firstBig()
+void firstBig()
 
-	void operation(string)
+void operation(string)
 
-	void addition()
+void addition()
 
-	void subtraction()
+void subtraction()
 
-	void multiplication()
+void multiplication()
 
