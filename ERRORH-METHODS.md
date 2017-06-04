@@ -11,4 +11,5 @@ string what()
 	> Constructor of ERRORH Class, To return msg.
 
 void print()
+
 	> Function, to print message if value of DEBUG is true.
